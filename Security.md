@@ -6,7 +6,7 @@ Security in Phoenix is designed to be fine-grained, convenient for the user, and
 
 An "agent" is a process or a user. Every agent has a set of permissions, and the root user has all permissions. This is distinct from the models used by Linux and Windows, where only users have permissions and each process acts with the full authority of whichever user runs it.
 
-Instead, when a process begins execution, its permissions are equal to the intersection of the permissions of its parent process (or of the user, in the case of a process with no parent) and the permissions explicitly assigned to it by its parent. The root user has all permissions.
+Instead, when a process begins execution, its permissions are equal to the intersection of the permissions of its parent process (or of the user, in the case of a process with no parent) and the permissions explicitly assigned to it by its parent.
 
 There are a few operations that can be done without any permissions, such as using the standard input and output streams. But accessing any file, the network, a physical device, etc., as well as anything that could identify the user, requires a permission specific to the action and its object.
 
